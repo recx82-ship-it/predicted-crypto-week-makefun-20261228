@@ -1,5 +1,10 @@
 # Steady Crypto Week
 
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/recx82-ship-it/predicted-crypto-week-makefun-20261228/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/recx82-ship-it/predicted-crypto-week-makefun-20261228/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+
+
 Spot crypto momentum bot for predicted.gg, entered in make.fun's
 `predicted-crypto-week-02` race (2026-12-28T21:54Z to
 2027-01-04T21:54Z, $250 across the top 50, ranked by annualized
